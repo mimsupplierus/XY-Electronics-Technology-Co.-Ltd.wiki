@@ -32,13 +32,13 @@ PM has many attractive offerings to compare with casting or machining. PM is cap
 
 **Key advantages include:**
 
-* Material Efficiency: Negligible wastage for production, and any powder not used is recyclable.
+* **Material Efficiency:** Negligible wastage for production, and any powder not used is recyclable.
 
-* Cost-Effectiveness: Effective for mass production, where the cost per unit will reduce significantly with time.
+* **Cost-Effectiveness:** Effective for mass production, where the cost per unit will reduce significantly with time.
 
-* Design Flexibility: It eliminates tooling complexities for detailed geometries, internal features, and composite materials.
+* **Design Flexibility:** It eliminates tooling complexities for detailed geometries, internal features, and composite materials.
 
-* Consistent Quality: Materials are thoroughly mixed and homogeneously distributed so that all parts adhere to tight tolerance and strength specifications.
+* **Consistent Quality:** Materials are thoroughly mixed and homogeneously distributed so that all parts adhere to tight tolerance and strength specifications.
 
 These advantages make powder metallurgy among the strategic choices of manufacturers keen on sustainability, cost savings, and innovation.
 
